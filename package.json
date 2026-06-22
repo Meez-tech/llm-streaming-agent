@@ -1,0 +1,29 @@
+{
+  "name": "llm-streaming-agent",
+  "version": "1.0.0",
+  "description": "A tiny, readable streaming AI agent in TypeScript: OpenAI chat completions with token streaming and real tool-calling, in ~120 lines.",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts"
+  },
+  "keywords": [
+    "openai",
+    "llm",
+    "ai-agent",
+    "tool-calling",
+    "function-calling",
+    "streaming",
+    "typescript"
+  ],
+  "author": "Ahmed Mohsen",
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^4.52.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  }
+}
